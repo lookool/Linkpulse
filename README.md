@@ -4,6 +4,10 @@ A small Go URL-shortening service with persistent visit metrics, a browser inter
 ## Run
 Requires Go 1.23+. Run `go run .` and open http://127.0.0.1:8080. Run `go test ./...` for tests.
 
+## Preview
+
+![LinkPulse Dashboard](docs/dashboard.png)
+
 ## API
 - `POST /api/links` with `{"url":"https://example.com"}` creates a link.
 - `GET /r/{id}` redirects and counts visits.
