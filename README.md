@@ -1,4 +1,5 @@
 # LinkPulse
+[![CI](https://github.com/lookool/Linkpulse/actions/workflows/ci.yml/badge.svg)](https://github.com/lookool/Linkpulse/actions/workflows/ci.yml)
 A small Go URL-shortening service with persistent visit metrics, a browser interface and a JSON API. Uses only the standard library.
 
 ## Run
