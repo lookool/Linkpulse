@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   LinkPulse | Overview
+  </title>
+  <link href="/static/css/style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <aside>
+   <div class="brand">
+    Link
+    <b>
+     Pulse
+    </b>
+   </div>
+   <nav>
+    <a href="#overview">
+     Overview
+    </a>
+    <a href="#create">
+     Create link
+    </a>
+    <a href="#links">
+     All links
+    </a>
+   </nav>
+   <small>
+    Local workspace · v2.0
+   </small>
+  </aside>
+  <main id="overview">
+   <header>
+    <div>
+     <div class="eyebrow">
+      WORKSPACE / ANALYTICS
+     </div>
+     <h1>
+      Link overview
+     </h1>
+     <p>
+      Manage your short links and understand their performance.
+     </p>
+    </div>
+    <button id="theme" type="button">
+     Toggle theme
+    </button>
+   </header>
+   <section class="cards">
+    <div class="panel">
+     <small>
+      Total links
+     </small>
+     <div class="metric" id="total">
+      0
+     </div>
+     <small>
+      Managed redirects
+     </small>
+    </div>
+    <div class="panel">
+     <small>
+      Total visits
+     </small>
+     <div class="metric" id="visits">
+      0
+     </div>
+     <small>
+      All recorded requests
+     </small>
+    </div>
+    <div class="panel">
+     <small>
+      Visits today
+     </small>
+     <div class="metric" id="today">
+      0
+     </div>
+     <small>
+      UTC calendar day
+     </small>
+    </div>
+   </section>
+   <div class="split">
+    <section class="panel">
+     <h2>
+      Traffic activity
+     </h2>
+     <small>
+      Last 7 days · UTC
+     </small>
+     <div aria-label="Daily visits" class="chart" id="chart">
+     </div>
+    </section>
+    <section class="panel" id="create">
+     <h2>
+      Create a short link
+     </h2>
+     <form id="form">
+      <label for="url">
+       Destination URL
+      </label>
+      <input id="url" placeholder="https://example.com" required="" type="url"/>
+      <label for="alias">
+       Custom alias (optional)
+      </label>
+      <input id="alias" pattern="[a-zA-Z0-9_\-]{3,48}" placeholder="summer-campaign"/>
+      <button class="primary">
+       Create link
+      </button>
+     </form>
+    </section>
+   </div>
+   <p id="notice" role="status">
+   </p>
+   <section class="panel" id="links">
+    <div class="between">
+     <h2>
+      All links
+     </h2>
+     <input aria-label="Search links" class="search" id="search" placeholder="Search links…"/>
+     <button id="refresh">
+      Refresh
+     </button>
+    </div>
+    <div class="scroll">
+     <table>
+      <thead>
+       <tr>
+        <th>
+         Short link
+        </th>
+        <th>
+         Destination
+        </th>
+        <th>
+         Visits
+        </th>
+        <th>
+         Created
+        </th>
+        <th>
+         Actions
+        </th>
+       </tr>
+      </thead>
+      <tbody id="rows">
+      </tbody>
+     </table>
+    </div>
+   </section>
+  </main>
+  <script defer="" src="/static/js/app.js">
+  </script>
+ </body>
+</html>
